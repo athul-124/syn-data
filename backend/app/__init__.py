@@ -1,0 +1,1 @@
+"""SynData FastAPI application package."""
